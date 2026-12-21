@@ -4,9 +4,7 @@ A modern Android application for managing notes. Built with modern Android devel
 
 ## 📱 App Demo
 
-> **Note:** Drag and drop your `.webm` app recording/evidence here!
-> <!-- Drop your .webm video file right below this line -->
-
+https://github.com/user-attachments/assets/f335000a-23fd-4246-840b-860bdd7469b2
 
 ## 🛠 Tech Stack
 
