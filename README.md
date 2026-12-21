@@ -47,3 +47,11 @@ Contributions are what make the open-source community such an amazing place to l
 ## 📝 License
 
 Distributed under the MIT License. See `LICENSE` for more information.
+
+## Support
+If you like this project and want to support my work, consider buying me a coffee:
+
+[![Buy Me A Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://www.buymeacoffee.com/infinityvaibhav)
+
+Or via link: [buymeacoffee.com/infinityvaibhav](https://buymeacoffee.com/infinityvaibhav)
+
